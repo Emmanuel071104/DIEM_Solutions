@@ -1,0 +1,266 @@
+/* 1. Botón de hamburguesa */
+.hamburger-section {
+    display: none !important;
+    justify-content: flex-end;
+}
+
+.hamburger-btn {
+    font-size: 2.2rem !important; 
+    cursor: pointer;
+    text-decoration: none !important;
+    position: relative;
+    z-index: 1001; 
+    transition: transform 0.3s ease;
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    width: 45px;
+    height: 45px;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    line-height: 1;
+}
+
+.hamburger-btn.menu-open {
+    color: #00ffd4; 
+    transform: rotate(90deg); 
+    font-weight: 900;
+    -webkit-text-stroke: 1.5px #00ffd4; 
+}
+
+/* 2. Reglas para Tablets y Celulares*/
+@media (max-width: 1024px) {
+    
+    body {
+        overflow-x: hidden;
+        width: 100%;
+    }
+    
+    .yeo-body, .container {
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+        width: 100% !important;
+        max-width: 100vw !important;
+        box-sizing: border-box !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    .columns {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+    .column {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    /* Mostrar el botón hamburguesa */
+    .hamburger-section {
+        display: flex !important;
+    }
+   
+    #nav-menu {
+        display: flex !important;
+        flex-direction: column;
+        justify-content: center; 
+        align-items: center;
+        position: fixed; 
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background-color: rgba(10, 0, 126, 0.65); 
+        backdrop-filter: blur(15px); 
+        padding: 0;
+        z-index: 1000;
+        opacity: 0;
+        visibility: hidden;
+        transform: scale(0.95) translateY(-20px);
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    #nav-menu.mobile-menu-active {
+        opacity: 1;
+        visibility: visible;
+        transform: scale(1) translateY(0);
+    }
+    
+    #nav-menu .btn.btn-link {
+        margin-bottom: 15px;
+        font-size: 1.1rem;
+        font-weight: 500;
+        color: #ffffff;
+        background: rgba(255, 255, 255, 0.1); 
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 50px;
+        padding: 12px 30px;
+        width: 260px; 
+        text-align: center;
+        transition: background 0.3s ease;
+    }
+
+    #nav-menu .btn.btn-link:hover {
+        background: rgba(255, 255, 255, 0.25);
+    }
+    
+    #nav-menu .btn-hire-me {
+        margin-top: 10px;
+        font-size: 1.1rem;
+        background-color: #00bc9e !important;
+        color: #ffffff !important;
+        border: none !important;
+        border-radius: 50px;
+        padding: 12px 30px;
+        width: 260px;
+        font-weight: bold;
+        box-shadow: 0 4px 15px rgba(0, 188, 158, 0.3);
+    }
+
+    .slogan .col-5, .images-container {
+        display: none !important; 
+    }
+    
+    .slogan .col-7, .tech-layout .slogan-content-tecnologias {
+        width: 100% !important; 
+        flex: none;
+    }
+    
+    .slogan-content {
+        margin-top: 30px !important;
+        text-align: center; 
+        display: flex;
+        flex-direction: column;
+        align-items: center; 
+    }
+
+    .slogan h1 {
+        font-size: 2.8rem;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .yeo-slogan p {
+        margin-left: auto;
+        margin-right: auto;
+        width: 100%;
+        text-align: center;
+    }
+
+    .tech-layout {
+        flex-direction: column; 
+        align-items: center; 
+    }
+
+    .contact-form { padding: 30px 20px !important; }
+    .yeo-footer .columns { flex-direction: column; align-items: center; }
+    .yeo-footer .column { width: 100%; margin-bottom: 25px; text-align: center; }
+}
+
+/* 3. Reglas para Celulares (Hasta 768px) */
+@media (max-width: 768px) {
+    .slogan {
+        padding-top: 3rem !important; 
+    }
+    .slogan-content {
+        margin-top: 20px !important;
+    }
+
+    .slogan h1 { font-size: 2rem; }
+    .feature-title { font-size: 1.2rem !important; padding: 0.5rem 0 !important; }
+    .yeo-do h3 { font-size: 1.1rem; }
+    .yeo-do p { font-size: 0.85rem; }
+    .section-header h2 { font-size: 1.8rem; margin-bottom: 40px; }
+    .tech-card h3 { font-size: 1.1rem; }
+    .tech-card p { font-size: 0.9rem; }
+    .yeo-work-feature { font-size: 1.8rem !important; }
+
+    .tabs-container { 
+        flex-direction: row !important;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0 10px; 
+        gap: 10px; 
+    }
+    .tech-tab { 
+        width: auto !important;
+        font-size: 13px; 
+        padding: 10px 20px; 
+    }
+
+    .yeo-do .yeo-do-content {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        border-bottom: none !important; 
+        margin-bottom: 10px !important;
+    }
+    .feature-title { border-bottom: none !important; }
+
+    .plans-slide .columns {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        display: flex;
+        flex-wrap: nowrap !important; 
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        padding-bottom: 20px; 
+        justify-content: flex-start !important;
+        gap: 20px !important;
+        
+        scrollbar-width: thin; 
+        scrollbar-color: #00bc9e rgba(0,0,0,0.05);
+        margin-top: 40px;
+    }
+
+    .plans-slide .columns::-webkit-scrollbar { height: 6px; display: block !important; }
+    .plans-slide .columns::-webkit-scrollbar-track { background: rgba(0, 0, 0, 0.05); border-radius: 10px; }
+    .plans-slide .columns::-webkit-scrollbar-thumb { background: #00bc9e; border-radius: 10px; }
+    .plans-slide .column.col-5, 
+    .plans-slide .column.col-md-5, 
+    .plans-slide .column.col-sm-12 {
+        flex: 0 0 100% !important; 
+        max-width: 100% !important;
+        scroll-snap-align: center; 
+    }
+
+    .tabs-container { flex-direction: column; padding: 0 10px; gap: 10px; }
+    .tech-tab { width: 100%; font-size: 14px; padding: 12px 15px; }
+
+    .yeo-do .yeo-do-content {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        
+        border-bottom: none !important; 
+        margin-bottom: 10px !important;
+    }
+
+    .yeo-do .columns {
+        flex-direction: column !important;
+        align-items: center;
+    }
+    
+    .yeo-do .column.col-4 {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: none;
+        margin-bottom: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .slogan h1 { 
+        font-size: 1.7rem;
+    }
+
+    .slogan{
+        padding-top: 3rem !important;
+    }
+
+    .slogan-content{
+        margin-top: 20px !important;
+    }
+
+    .contact-form { padding: 20px 15px !important; }
+}
