@@ -1,0 +1,163 @@
+{% extends "base.html" %}
+
+{% block title %}{{ proyecto.titulo }} | Portafolio DIEM Solutions{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <nav class="case-breadcrumb" aria-label="Ruta de navegación">
+            <a href="/">Inicio</a>
+            <span>/</span>
+            <a href="/portafolio">Portafolio</a>
+            <span>/</span>
+            <span>Caso de Arquitectura</span>
+        </nav>
+
+        <span class="tech-eyebrow">{{ proyecto.categoria }}</span>
+        <h1>{{ proyecto.titulo }}</h1>
+        <p>{{ proyecto.subtitulo }}</p>
+    </div>
+</section>
+
+<section class="home-section">
+    <div class="container">
+        <div class="columns">
+
+            <div class="column col-8 col-md-12">
+
+                <div class="case-section-block">
+                    <div class="case-block-header">
+                        <span class="card-tag">01 · Evidencia del Entorno Demo (Datos Sintéticos NDA)</span>
+                        <h2>Implementación Funcional</h2>
+                    </div>
+
+                    <div class="portfolio-media-frame">
+                        {% if proyecto.evidencias|length > 1 %}
+                        <div class="evidence-tabs" role="tablist" aria-label="Etapas del flujo">
+                            {% for ev in proyecto.evidencias %}
+                            <button type="button"
+                                class="evidence-tab {{ 'is-active' if loop.first else '' }}"
+                                data-evidence-tab="{{ loop.index0 }}"
+                                role="tab"
+                                aria-selected="{{ 'true' if loop.first else 'false' }}">
+                                {{ ev.tab }}
+                            </button>
+                            {% endfor %}
+                        </div>
+                        {% endif %}
+
+                        <div class="evidence-panels">
+                            {% for ev in proyecto.evidencias %}
+                            <figure class="evidence-panel {{ 'is-active' if loop.first else '' }}" data-evidence-panel="{{ loop.index0 }}">
+                                <img class="portfolio-detail-img" src="{{ url_for('static', filename=ev.imagen) }}" alt="{{ ev.tab }} - {{ proyecto.titulo }}">
+                                <figcaption>{{ ev.pie }}</figcaption>
+                            </figure>
+                            {% endfor %}
+                        </div>
+                    </div>
+                </div>
+
+                <div class="case-section-block">
+                    <span class="card-tag">02 · Diagnóstico Inicial</span>
+                    <h2>Contexto y Cuello de Botella Operativo</h2>
+                    <p>{{ proyecto.reto }}</p>
+                </div>
+
+                <div class="case-section-block">
+                    <span class="card-tag">03 · Diseño de Ingeniería</span>
+                    <h2>Arquitectura y Flujo de Ejecución</h2>
+                    <div class="architecture-steps">
+                        {% for paso in proyecto.arquitectura %}
+                        <div class="arch-step-item">
+                            <h3>{{ paso.titulo }}</h3>
+                            <p>{{ paso.detalle }}</p>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+
+            </div>
+
+            <aside class="column col-4 col-md-12">
+                <div class="case-sidebar-sticky">
+
+                    <div class="enterprise-card case-sidebar-card">
+                        <span class="card-tag">Stack Tecnológico</span>
+                        <h4>Herramientas y Estándares</h4>
+                        <div class="portfolio-card-tags">
+                            {% for tech in proyecto.stack %}
+                            <span class="stack-tag">{{ tech }}</span>
+                            {% endfor %}
+                        </div>
+
+                        <hr class="sidebar-divider">
+
+                        <span class="card-tag">Resultados</span>
+                        <h4>Entregables Clave</h4>
+                        <ul class="check-list">
+                            {% for ent in proyecto.entregables %}
+                            <li>{{ ent }}</li>
+                            {% endfor %}
+                        </ul>
+
+                        <a class="btn-primary-cta btn-full" href="/contacto">Cotizar arquitectura similar</a>
+                        <a class="btn-secondary-cta btn-full" href="/portafolio" style="margin-top: 0.65rem;">← Volver al portafolio</a>
+                    </div>
+
+                </div>
+            </aside>
+
+        </div>
+    </div>
+</section>
+
+<section class="home-section section-alt">
+    <div class="container">
+        <div class="section-heading">
+            <span class="tech-eyebrow">Explorar más</span>
+            <h2>Otras Arquitecturas de Referencia</h2>
+        </div>
+
+        <div class="columns card-grid">
+            {% for otro in otros_proyectos %}
+            <div class="column col-6 col-md-12">
+                <a class="portfolio-grid-card" href="{{ url_for('proyecto_detalle', slug=otro.slug) }}">
+                    <div class="portfolio-card-body">
+                        <span class="card-tag">{{ otro.categoria }}</span>
+                        <h3>{{ otro.titulo }}</h3>
+                        <p>{{ otro.resumen_corto }}</p>
+                        <span class="card-link">Ver estudio de caso →</span>
+                    </div>
+                </a>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+{% if proyecto.evidencias|length > 1 %}
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const tabs = Array.from(document.querySelectorAll("[data-evidence-tab]"));
+    const panels = Array.from(document.querySelectorAll("[data-evidence-panel]"));
+
+    tabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+            const targetIdx = tab.getAttribute("data-evidence-tab");
+
+            tabs.forEach((t) => {
+                const active = t.getAttribute("data-evidence-tab") === targetIdx;
+                t.classList.toggle("is-active", active);
+                t.setAttribute("aria-selected", active ? "true" : "false");
+            });
+
+            panels.forEach((p) => {
+                const active = p.getAttribute("data-evidence-panel") === targetIdx;
+                p.classList.toggle("is-active", active);
+            });
+        });
+    });
+});
+</script>
+{% endif %}
+{% endblock %}

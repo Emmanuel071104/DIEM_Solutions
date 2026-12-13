@@ -1,0 +1,135 @@
+{% extends "base.html" %}
+
+{% block title %}Portafolio y Arquitecturas de Referencia | DIEM Solutions{% endblock %}
+
+{% block content %}
+<section class="page-header diem-folder-header">
+    <div class="container">
+        <div class="columns align-center">
+
+            <!-- Título + Aviso NDA -->
+            <div class="column col-6 col-md-12">
+                <span class="tech-eyebrow">Arquitecturas de Referencia</span>
+                <h1>Soluciones diseñadas para eliminar procesos manuales y dar visibilidad operativa</h1>
+                <p>Selecciona cualquiera de nuestros casos de estudio para explorar a profundidad su arquitectura técnica, flujo de datos y resultados operativos.</p>
+
+                <div class="nda-notice" role="note">
+                    <svg class="nda-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        <path d="M9 12l2 2 4-4" />
+                    </svg>
+                    <div>
+                        <strong>Confidencialidad (NDA):</strong> Todas las demostraciones operan sobre <strong>datos sintéticos anonimizados</strong> que replican lógicas de producción reales.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Folder -->
+            <div class="column col-6 col-md-12">
+                <div class="diem-folder-wrapper" id="diem-folder-wrapper" role="img" aria-label="Animación minimalista de archivo de arquitecturas de datos">
+                    <div class="diem-folder-scene diem-folder-is-playing" id="diem-folder-scene">
+
+                        <div class="diem-folder-particles" aria-hidden="true">
+                            <span class="diem-folder-pt diem-folder-pt-dot diem-folder-pt-1"></span>
+                            <span class="diem-folder-pt diem-folder-pt-sq  diem-folder-pt-2"></span>
+                            <span class="diem-folder-pt diem-folder-pt-dot diem-folder-pt-3"></span>
+                            <span class="diem-folder-pt diem-folder-pt-sq  diem-folder-pt-4"></span>
+                            <span class="diem-folder-pt diem-folder-pt-dot diem-folder-pt-5"></span>
+                            <span class="diem-folder-pt diem-folder-pt-sq  diem-folder-pt-6"></span>
+                            <span class="diem-folder-pt diem-folder-pt-dot diem-folder-pt-7"></span>
+                        </div>
+
+                        <div class="diem-folder-cards" aria-hidden="true">
+
+                            <div class="diem-folder-card diem-folder-card-bars">
+                                <svg viewBox="0 0 56 36" fill="none">
+                                    <line x1="6" y1="31" x2="50" y2="31" stroke="#E5E7EB" stroke-width="1.5" stroke-linecap="round" />
+                                    <rect x="10" y="21" width="6" height="10" rx="1.5" fill="#000000" />
+                                    <rect x="20" y="16" width="6" height="15" rx="1.5" fill="#000000" />
+                                    <rect x="30" y="11" width="6" height="20" rx="1.5" fill="#000000" />
+                                    <rect x="40" y="5"  width="6" height="26" rx="1.5" fill="#000000" />
+                                </svg>
+                            </div>
+
+                            <div class="diem-folder-card diem-folder-card-kpi">
+                                <svg class="diem-folder-kpi-arrow" viewBox="0 0 16 16" fill="none">
+                                    <path d="M3.5 12.5L12.5 3.5M12.5 3.5H6M12.5 3.5V10" stroke="#000000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                                <span class="diem-folder-kpi-text">+38% KPI</span>
+                            </div>
+
+                            <div class="diem-folder-card diem-folder-card-nodes">
+                                <svg viewBox="0 0 60 36" fill="none">
+                                    <line x1="15" y1="18" x2="43" y2="10" stroke="#000000" stroke-width="1.5" />
+                                    <line x1="15" y1="18" x2="43" y2="26" stroke="#000000" stroke-width="1.5" />
+                                    <circle cx="15" cy="18" r="4.5" fill="#FFFFFF" stroke="#000000" stroke-width="1.7" />
+                                    <circle cx="43" cy="10" r="4.5" fill="#000000" />
+                                    <circle cx="43" cy="26" r="4.5" fill="#FFFFFF" stroke="#000000" stroke-width="1.7" />
+                                </svg>
+                            </div>
+
+                            <div class="diem-folder-card diem-folder-card-code">
+                                <span>{ JSON &rarr; BI }</span>
+                            </div>
+
+                        </div>
+
+                        <button type="button" class="diem-folder-unit" id="diem-folder-unit" aria-label="Reproducir animación de archivo">
+                            <span class="diem-folder-back" aria-hidden="true">
+                                <span class="diem-folder-tab"></span>
+                                <span class="diem-folder-cavity"></span>
+                            </span>
+
+                            <span class="diem-folder-front" aria-hidden="true">
+                                <span class="diem-folder-notch"></span>
+                            </span>
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Tarjetas -->
+<section class="home-section">
+    <div class="container">
+        <div class="columns card-grid">
+            {% for slug, item in proyectos.items() %}
+            <div class="column col-4 col-md-12">
+                <a class="portfolio-grid-card" href="{{ url_for('proyecto_detalle', slug=slug) }}" aria-label="Ver detalles de {{ item.titulo }}">
+                    <div class="portfolio-card-media">
+                        <img class="portfolio-card-thumb" src="{{ url_for('static', filename=item.imagen_principal) }}" alt="{{ item.titulo }}">
+                    </div>
+
+                    <div class="portfolio-card-body">
+                        <span class="card-tag">{{ item.categoria }}</span>
+                        <h3>{{ item.titulo }}</h3>
+                        <p>{{ item.resumen_corto }}</p>
+
+                        <div class="portfolio-card-tags">
+                            {% for tech in item.stack[:3] %}
+                            <span class="stack-tag">{{ tech }}</span>
+                            {% endfor %}
+                        </div>
+
+                        <span class="card-link">Explorar arquitectura completa →</span>
+                    </div>
+                </a>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="cta-banner">
+    <div class="container text-center">
+        <h2>¿Quieres implementar una arquitectura similar en tu empresa?</h2>
+        <p>Agenda un diagnóstico técnico de 20 minutos para evaluar tus fuentes de datos o sistemas actuales.</p>
+        <a class="btn-primary-cta" href="/contacto">Solicitar Diagnóstico Técnico</a>
+    </div>
+</section>
+<script src="{{ url_for('static', filename='js/portafolio-animation.js') }}"></script>
+{% endblock %}

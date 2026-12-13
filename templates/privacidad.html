@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block title %}Aviso de Privacidad | DIEM Solutions{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <span class="tech-eyebrow">Marco Legal</span>
+        <h1>Aviso de Privacidad</h1>
+        <p>Última actualización: 2026</p>
+    </div>
+</section>
+
+<section class="home-section">
+    <div class="container">
+        <div class="columns">
+            <div class="column col-8 col-md-12 col-mx-auto">
+                <div class="enterprise-card">
+                    <h3>1. Responsable del tratamiento de datos</h3>
+                    <p>Placeholder: Razón social / titular responsable de DIEM Solutions y domicilio de contacto.</p>
+
+                    <h3>2. Datos personales recabados</h3>
+                    <p>Placeholder: Nombre, correo corporativo y empresa proporcionados voluntariamente en los formularios de diagnóstico.</p>
+
+                    <h3>3. Finalidad del tratamiento</h3>
+                    <p>Placeholder: Contacto comercial, evaluación técnica y seguimiento de propuestas de consultoría.</p>
+
+                    <div style="margin-top: 2rem;">
+                        <a href="{{ url_for('static', filename='legal.pdf') }}" target="_blank" rel="noopener noreferrer" class="btn-secondary-cta">
+                            Descargar Documento Legal Completo (PDF)
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

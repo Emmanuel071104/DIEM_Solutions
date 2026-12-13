@@ -1,383 +1,364 @@
-<!DOCTYPE html>
-<html lang="en">
+{% extends "base.html" %}
 
-<head>
-    <meta name="generator" content="Hugo 0.48" />
-    <meta charset="utf-8">
-    <meta name="robots" content="index, follow">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <link rel="icon" type="image/png" href="../static/images1/logotipo4.svg">
-    <link href="https://fonts.googleapis.com/css?family=Poppins:200,400,700" rel="stylesheet">
-    <link rel="stylesheet" href="../static/css/spectre.css">
-    <link rel="stylesheet" href="../static/css/spectre-icons.css">
-    <link rel="stylesheet" href="../static/css/spectre-exp.css">
-    <link rel="stylesheet" href="../static/css/yeo.css">
-    <link rel="stylesheet" href="../static/css/style.css">
-    <link rel="stylesheet" href="../static/css/responsive.css">
-    <meta property="og:site_name" content="">
-    <meta property="og:image" content="">
-    <script src="https://www.google.com/recaptcha/api.js?render=6Ldd6QAuAAAAAF6GEli9sNgjjgl6Ohan9-2CnVOw"></script>
+{% block title %}Consultoría en Business Intelligence e Integración de Sistemas | DIEM Solutions{% endblock %}
 
-    <!--Optimizacion SEO-->
-    <title>Consultora en analisis de datos e integracion de sistemas | DIEM Solutions</title>
-    <meta name="description" content="Especialistas en analisis de datos con Power BI y arquitectura SAP Integration Suite. 
-    Transforma tus datos y automatiza tu negocio.">
-    <meta name="keywords" content="anàlisis de datos, Power BI, SAP CPI, SAP Integration Suite, dashboards, automatizaciòn, consultorìa TI, modelado de datos, ETL">
-    <meta name="author" content="Emmanuel Cabrera - DIEM Solutions">
-
-    <!--Etiquetas Open Graph-->
-    <meta property="og:title" content="Soluciones TI: Power BI y SAP CPI | DIEM Solutions">
-    <meta property="og:description" content="LLeva el control de tu empresa al siguiente nivel con dashboards interactivos y automatizacòn de procesos empresariales.">
-    <meta property="og:url" content="https://www.diemsolutions.me/">
-    <meta property="og:type" content="website">
-
-</head>
-
-<body>
-    <div class="yeo-slogan">
-        <div class="container yeo-header">
-            <div class="columns">
-                <div class="column col-12">
-                    <header class="navbar">
-                        <section class="navbar-section">
-                            <a class="navbar-brand logo" href="./">
-                                <img class="logo-img" src="../static/images1/DIEM.png" alt=""><span>DIEM Solutions</span>
-                            </a>
-                        </section>
-                        <!--Boton de menu movil-->
-                        <section class="navbar-section hamburger-section">
-                            <button id="menu-toggle" class="btn btn-link text-light hamburger-btn">☰</button>
-                        </section>
-
-                        
-                        <section class="navbar-section hide-sm" id="nav-menu">
-                            <a class="btn btn-link" href="#we-do">¿Qué resolvemos?</a>
-                            <a class="btn btn-link" href="#jump-buttons">Soluciones</a>
-                            <a class="btn btn-link" href="#tecnologias">Tecnologías</a>
-                            <a class="btn btn-primary btn-hire-me" href="#contacto">Hablemos de tu negocio</a>
-                        </section>
-                    </header>
+{% block content %}
+<!-- 1. HERO -->
+<section class="hero-section">
+    <div class="container">
+        <div class="columns hero-grid">
+            <div class="column col-6 col-md-12 hero-copy">
+                <span class="tech-eyebrow">Business Intelligence · SAP Integration Suite</span>
+                <h1 class="hero-title">
+                    Adiós a los reportes manuales. Conectamos tus sistemas y centralizamos tus KPIs. 
+                </h1>
+                <p class="hero-description">
+                    Integramos tu ERP, CRM  y hojas de cálculo para eliminar la captura manual y darte tableros ejecutivos listos
+                    para decidir cada dia. 
+                </p>
+                <div class="hero-actions">
+                    <a href="/contacto" class="btn-primary-cta">Agendar Diagnóstico</a>
+                    <a href="/portafolio" class="btn-secondary-cta">Explorar Demos</a>
+                </div>
+                <div class="hero-stack">
+                    <span class="stack-label">Ecosistema:</span>
+                    <span class="stack-tag">Microsoft Power BI</span>
+                    <span class="stack-tag">SAP CPI</span>
+                    <span class="stack-tag">SQL &amp; ETL</span>
+                    <span class="stack-tag">APIs REST / SOAP</span>
                 </div>
             </div>
-        </div>
-        <div class="container slogan">
-            <div class="columns">
-                <div class="column col-7 col-sm-12">
-                    <div class="slogan-content">
-                        <h1>
-                            <span class="slogan-bold">Inteligencia</span>
-                            <span class="slogan-bold">de negocios e</span> 
-                            <span class="slogan-bold">integración de</span>
-                            <span class="slogan-bold">datos para</span>
-                            <span class="slogan-bold">empresas</span>  
-                        </h1>
-                        <p>Eliminamos los silos de información. Conectamos tus sistemas operativos y centralizamos
-                            tus datos en tableros interactivos para que tomes decisiones estratégicas en tiempo real</p>
 
+            <div class="column col-6 col-md-12 hero-visual">
+                <div class="pipeline-widget" id="hero-pipeline" aria-label="Diagrama interactivo de integración y análisis de datos">
+
+                    <div class="pipeline-header">
+                        <div class="pipeline-dots"><span></span><span></span><span></span></div>
+                        <span class="pipeline-code-title">DIEM_PIPELINE</span>
+                        <span class="pipeline-status"><span class="status-pulse">
                     </div>
-                </div>
-                <div class="column col-5 hide-sm">
-                    <img class="slogan-img" src="../static/images1/Portada2.png" alt="">
-                </div>
-                </div>
-            </div>
-        </div>
-        <div class="yeo-do" id="we-do">
-            <div class="container yeo-body">
-                <div class="columns">
-                    <div class="column col-12">
-                        <h2 class="feature-title">Qué resolvemos</h2>
-                    </div>
-                    <div class="column col-4 col-sm-12">
-                        <div class="yeo-do-content">
-                            <img src="../static/images1/Datos.png" alt="">
-                            <h3>Visualización de datos</h3>
-                            <p>Transformamos tus hojas de cálculo y bases de datos dispersas en tableros interactivos. Visualiza
-                                las métricas clave de tus operaciones en tiempo real para tomar decisiones estratégias.
-                            </p>
+
+                    <!-- Animación Hero-->
+                    <div class="hub-stage">
+
+                        <!-- Haces de luz SVG -->
+                        <svg class="hub-beams-svg" viewBox="0 0 540 250" preserveAspectRatio="none" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="beam-amber" gradientUnits="userSpaceOnUse" x1="122" y1="0" x2="218" y2="0">
+                                    <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.1" />
+                                    <stop offset="60%" stop-color="#F59E0B" stop-opacity="0.95" />
+                                    <stop offset="100%" stop-color="#38BDF8" stop-opacity="1" />
+                                </linearGradient>
+                                <linearGradient id="beam-blue" gradientUnits="userSpaceOnUse" x1="122" y1="0" x2="218" y2="0">
+                                    <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.1" />
+                                    <stop offset="100%" stop-color="#38BDF8" stop-opacity="1" />
+                                </linearGradient>
+                                <linearGradient id="beam-violet" gradientUnits="userSpaceOnUse" x1="122" y1="0" x2="218" y2="0">
+                                    <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.1" />
+                                    <stop offset="60%" stop-color="#A78BFA" stop-opacity="0.95" />
+                                    <stop offset="100%" stop-color="#38BDF8" stop-opacity="1" />
+                                </linearGradient>
+                                <linearGradient id="beam-emerald" gradientUnits="userSpaceOnUse" x1="322" y1="0" x2="394" y2="0">
+                                    <stop offset="0%" stop-color="#38BDF8" stop-opacity="1" />
+                                    <stop offset="45%" stop-color="#10B981" stop-opacity="1" />
+                                    <stop offset="100%" stop-color="#10B981" stop-opacity="0.2" />
+                                </linearGradient>
+                            </defs>
+
+                            <!-- Rutas base -->
+                            <path d="M 122 44 C 172 44, 172 125, 218 125" class="beam-track" />
+                            <path d="M 122 125 L 218 125" class="beam-track" />
+                            <path d="M 122 206 C 172 206, 172 125, 218 125" class="beam-track" />
+
+                            <path d="M 322 125 C 358 125, 358 44, 394 44" class="beam-track" />
+                            <path d="M 322 125 L 394 125" class="beam-track" />
+                            <path d="M 322 125 C 358 125, 358 206, 394 206" class="beam-track" />
+
+                            <!-- Haces de entrada -->
+                            <path d="M 122 44 C 172 44, 172 125, 218 125" class="beam-pulse-in" stroke="url(#beam-amber)" />
+                            <path d="M 122 125 L 218 125" class="beam-pulse-in delay-slight" stroke="url(#beam-blue)" />
+                            <path d="M 122 206 C 172 206, 172 125, 218 125" class="beam-pulse-in" stroke="url(#beam-violet)" />
+
+                            <!-- Haces de salida -->
+                            <path d="M 322 125 C 358 125, 358 44, 394 44" class="beam-pulse-out" stroke="url(#beam-emerald)" />
+                            <path d="M 322 125 L 394 125" class="beam-pulse-out" stroke="url(#beam-emerald)" />
+                            <path d="M 322 125 C 358 125, 358 206, 394 206" class="beam-pulse-out" stroke="url(#beam-emerald)" />
+                        </svg>
+
+                        <!-- COLUMNA IZQUIERDA: 3 Fuentes -->
+                        <div class="hub-col-left">
+                            <button type="button" class="hub-node is-active" data-xray-node
+                                data-xray-title="01 · ERP / SAP"
+                                data-xray-desc="Conexión directa con inventarios y facturación sin exportar archivos planos.">
+                                <svg class="hub-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="3" width="20" height="7" rx="2" />
+                                    <rect x="2" y="14" width="20" height="7" rx="2" />
+                                    <line x1="6" y1="6.5" x2="6.01" y2="6.5" />
+                                    <line x1="6" y1="17.5" x2="6.01" y2="17.5" />
+                                </svg>
+                                <span class="hub-node-label">ERP / SAP</span>
+                            </button>
+
+                            <button type="button" class="hub-node" data-xray-node
+                                data-xray-title="02 · CRM / Ventas"
+                                data-xray-desc="Pedidos, clientes y cotizaciones sincronizados en tiempo real entre áreas.">
+                                <svg class="hub-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                    <circle cx="9" cy="7" r="4" />
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                                </svg>
+                                <span class="hub-node-label">CRM / Ventas</span>
+                            </button>
+
+                            <button type="button" class="hub-node" data-xray-node
+                                data-xray-title="03 · Excel / DB"
+                                data-xray-desc="Consolidación automática de hojas dispersas y bases operativas en un solo flujo.">
+                                <svg class="hub-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <ellipse cx="12" cy="5" rx="9" ry="3" />
+                                    <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                                    <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                                </svg>
+                                <span class="hub-node-label">Excel / DB</span>
+                            </button>
                         </div>
-                    </div>
-                    <div class="column col-4 col-sm-12">
-                        <div class="yeo-do-content">
-                            <img src="../static/images1/Web.png" alt="">
-                            <h3>Soluciones web y gestión</h3>
-                            <p>Construimos plataformas y aplicaciones internas estructuradas y seguras. Automatizamos procesos manuales
-                                para optimizar la administración de tus recursos financieros o logísticos. 
-                            </p>
+
+                        <!-- COLUMNA CENTRAL-->
+                        <div class="hub-col-center">
+                            <button type="button" class="hub-core-node" data-xray-node
+                                data-xray-title="04 · Integración &amp; DW"
+                                data-xray-desc="Orquestación SAP CPI, limpieza ETL y modelado estrella sin errores humanos.">
+                                <span class="hub-radar-ring" aria-hidden="true"></span>
+                                <svg class="hub-core-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                                    <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                                    <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                                    <path d="M10 6.5h4" />
+                                    <path d="M17.5 10v4" />
+                                    <path d="M6.5 10v4.5a3 3 0 0 0 3 3H14" />
+                                </svg>
+                                <span class="hub-core-label">Integración &amp; DW</span>
+                            </button>
                         </div>
-                    </div>
-                    <div class="column col-4 col-sm-12">
-                        <div class="yeo-do-content">
-                            <img src="../static/images1/Integracion.png" alt="">
-                            <h3>Integración de sistemas</h3>
-                            <p>Conectamos tu ecosistema tecnológico. Diseñamos flujos de comunicación eficientes mediante APIs para que la
-                                información se sincronice automáticamente entre todas tus plataformas operativas.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
 
-        <div class="yeo-work" id="we-work">
-            <div class="container yeo-body">
-                <div class="columns">
-                    <div class="column col-12 col-sm-12">
-                        <h2 class="feature-title">Soluciones</h2>
-                    </div>
-                    <div class="column col-10 col-sm-12 centered" id="jump-buttons">
-                        <h2 class="yeo-work-feature">
-                            Datos complejos, decisiones simples.
-                        </h2>
-                    </div>
-                </div>
-
-                <div class="tabs-container">
-                    <button class="tech-tab active" id="tab-bi" onclick="switchTab('bi')">Business Intelligence</button>
-                    <button class="tech-tab" id="tab-is" onclick="switchTab('is')">Integración de Sistemas</button>
-                </div>
-            </div>
-        </div>
-
-        <div class="yeo-price" id="price">
-            <div class="plans-slider-wrapper">
-                <div class="plans-slider" id="plans-slider">
-                    
-                    <div class="plans-slide" id="slide-bi">
-                        <div class="container yeo-body col-sm-12">
-                            <div class="columns" style="justify-content: center; gap: 20px;">
-
-                                <div class="column col-5 col-md-5 col-sm-12">
-                                    <div class="panel">
-                                        <div class="panel-header">
-                                            <div class="panel-tittle"><span>DIGITALIZACIÓN BI</span></div>
-                                        </div>
-                                        <div class="panel-body">
-                                            <p>Ideal para empresas dando el salto a la digitalización de reportes.</p>
-                                            <ul class="lista-puntos">
-                                                <li>Transformamos hojas de cálculo en tableros interactivos.</li>
-                                                <li>Claridad visual inmediata de tus métricas clave.</li>
-                                                <li>Implementación ágil sin inversiones costosas en TI.</li>
-                                            </ul>
-                                        </div>
-                                        <div class="panel-footer">
-                                            <a class="button" href="#contacto">Comenzar Digitalización</a>
-                                        </div>
-                                    </div>
+                        <!-- COLUMNA DERECHA -->
+                        <div class="hub-col-right">
+                            <button type="button" class="hub-kpi-node" data-xray-node
+                                data-xray-title="05 · Eficiencia Operativa"
+                                data-xray-desc="Elimina hasta 95% de captura manual repetitiva y retrasos en cierres.">
+                                <div class="kpi-top-row">
+                                    <svg class="kpi-mini-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <circle cx="12" cy="12" r="9" />
+                                        <polyline points="12 7 12 12 15 14" />
+                                    </svg>
+                                    <span class="hub-kpi-num">-95%</span>
                                 </div>
+                                <span class="hub-kpi-lbl">Trabajo manual</span>
+                            </button>
 
-                                <div class="column col-5 col-md-5 col-sm-12">
-                                    <div class="panel">
-                                        <div class="panel-header">
-                                            <div class="panel-tittle"><span>BI CENTRALIZADO</span></div>
-                                        </div>
-                                        <div class="panel-body">
-                                            <p>Para operaciones basadas al 100% en el análisis de datos.</p>
-                                            <ul class="lista-puntos">
-                                                <li>Data Warehouse centralizado y modelos analíticos.</li>
-                                                <li>Alertas automáticas de fugas de capital y rendimiento.</li>
-                                                <li>Múltiples fuentes de datos en un solo panel directivo.</li>
-                                            </ul>
-                                        </div>
-                                        <div class="panel-footer">
-                                            <a class="button" href="#contacto">Potenciar Análisis</a>
-                                        </div>
-                                    </div>
+                            <button type="button" class="hub-kpi-node" data-xray-node
+                                data-xray-title="06 · Visibilidad Power BI"
+                                data-xray-desc="Tableros ejecutivos actualizados 24/7 para dirigir con métricas reales.">
+                                <div class="kpi-top-row">
+                                    <svg class="kpi-mini-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <polyline points="23 4 23 10 17 10" />
+                                        <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10" />
+                                    </svg>
+                                    <span class="hub-kpi-num">24/7</span>
                                 </div>
+                                <span class="hub-kpi-lbl">Tiempo real</span>
+                            </button>
 
-                            </div>
-                        </div>
-                    </div>
-
-                    <!--SLIDE 2: INTEGRACION DE SISTEMAS-->
-                    <div class="plans-slide" id="slide-is">
-                        <div class="container yeo-body col-sm-12">
-                            <div class="columns" style="justify-content: center; gap: 20px;">
-
-                                <div class="column col-5 col-md-5 col-sm-12">
-                                    <div class="panel">
-                                        <div class="panel-header">
-                                            <div class="panel-tittle"><span>AUTOMATIZACIÓN DE SISTEMAS</span></div>
-                                        </div>
-                                        <div class="panel-body">
-                                            <p>Para empresas en crecimiento con sistemas desconectados.</p>
-                                            <ul class="lista-puntos">
-                                                <li>Sincronización total entre tu CRM, ERP o plataformas web.</li>
-                                                <li>Eliminación de captura manual y errores de traslado.</li>
-                                                <li>Recuperación de horas de trabajo valiosas para tu equipo.</li>
-                                            </ul>
-                                        </div>
-                                        <div class="panel-footer">
-                                            <a class="button" href="#contacto">Automatizar Procesos</a>
-                                        </div>
+                            <button type="button" class="hub-kpi-node hub-kpi-featured" data-xray-node
+                                data-xray-title="07 · Gobernanza Total"
+                                data-xray-desc="Auditoría completa desde el dato de origen hasta el indicador directivo.">
+                                <div class="kpi-top-row">
+                                    <div class="mini-bars" aria-hidden="true">
+                                        <span></span><span></span><span></span>
                                     </div>
+                                    <span class="hub-kpi-num">100%</span>
                                 </div>
-
-                   
-                                <div class="column col-5 col-md-5 col-sm-12">
-                                    <div class="panel">
-                                        <div class="panel-header">
-                                            <div class="panel-tittle"><span>INTEGRACIÓN AVANZADA</span></div>
-                                        </div>
-                                        <div class="panel-body">
-                                            <p>Para operaciones consolidadas de alto volumen (Ej. SAP).</p>
-                                            <ul class="lista-puntos">
-                                                <li>Integración corporativa con SAP Integration Suite y ecosistemas robustos.</li>
-                                                <li>Gestión de lógicas complejas (múltiples canales, facturación, EDI).</li>
-                                                <li>Arquitectura diseñada para soportar escalabilidad total.</li>
-                                            </ul>
-                                        </div>
-                                        <div class="panel-footer">
-                                            <a class="button" href="#contacto">Consultar Arquitectura</a>
-                                        </div>
-                                    </div>
-                                </div>
-
-                            </div>              
+                                <span class="hub-kpi-lbl">Trazabilidad</span>
+                            </button>
                         </div>
                     </div>
-                    
+
+                    <div class="xray-drawer" id="xray-panel" aria-live="polite">
+                        <span class="xray-badge" id="xray-tag">01 · ERP / SAP</span>
+                        <p class="xray-copy" id="xray-text">Conexión directa con inventarios y facturación sin exportar archivos planos.</p>
+                    </div>
+
                 </div>
             </div>
         </div>
-        
+    </div>
+</section>
 
-        <div class="tecnologias-usadas">
-            <div class="container yeo-body">
-                
-  
-                <div class="columns">
-                    <div class="column col-12 col-sm-12">
-                        <h2 class="feature-title">Tecnologías</h2>
+<!-- 2. QUÉ SOLUCIONAMOS -->
+<section class="home-section">
+    <div class="container">
+        <div class="section-heading">
+            <span class="tech-eyebrow">Qué solucionamos</span>
+            <h2>Dos enfoques en eficiencia operativa</h2>
+            <p>Estructuramos tus datos internos y conectamos tus plataformas críticas sin fricción.</p>
+        </div>
+
+        <div class="columns card-grid">
+            <div class="column col-6 col-sm-12">
+                <article class="enterprise-card">
+                    <span class="card-tag">01 · Analítica e Inteligencia de Negocio</span>
+                    <h3>Business Intelligence &amp; Visualización</h3>
+                    <p>Transformamos hojas de cálculo y bases dispersas en modelos analíticos centralizados y tableros ejecutivos en Power BI.</p>
+                    <ul class="check-list">
+                        <li>Modelado dimensional y limpieza automatizada (ETL)</li>
+                        <li>KPIs financieros, comerciales y de inventario en vivo</li>
+                        <li>Control de acceso por roles y actualización programada</li>
+                    </ul>
+                    <a href="/servicios#business-intelligence" class="card-link">Explorar soluciones de BI →</a>
+                </article>
+            </div>
+
+            <div class="column col-6 col-sm-12">
+                <article class="enterprise-card">
+                    <span class="card-tag">02 · Integración y Conectividad</span>
+                    <h3>Integración de Sistemas &amp; APIs</h3>
+                    <p>Diseñamos flujos de comunicación automatizados entre ERP, CRM y plataformas web mediante SAP Integration Suite y APIs.</p>
+                    <ul class="check-list">
+                        <li>Eliminación de doble captura y errores de traslado</li>
+                        <li>Sincronización de pedidos, facturación e inventarios</li>
+                        <li>Arquitecturas escalables con monitoreo y manejo de errores</li>
+                    </ul>
+                    <a href="/servicios#integracion-sistemas" class="card-link">Ver arquitectura de integración →</a>
+                </article>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 3. PORTAFOLIO -->
+<!-- Muestra de Portafolio en Inicio -->
+<section class="home-section section-alt">
+    <div class="container">
+        <div class="section-heading text-center">
+            <span class="tech-eyebrow">Casos de Referencia</span>
+            <h2>Arquitecturas implementadas en analítica e integración</h2>
+            <p>Muestras funcionales de visualización ejecutiva e integración entre sistemas.</p>
+        </div>
+
+        <div class="columns card-grid">
+            {% for item in proyectos_destacados %}
+            <div class="column col-6 col-md-12">
+                <a class="portfolio-grid-card" href="{{ url_for('proyecto_detalle', slug=item.slug) }}" aria-label="Ver arquitectura de {{ item.titulo }}">
+                    <div class="portfolio-card-media">
+                        <img class="portfolio-card-thumb" src="{{ url_for('static', filename=item.imagen_principal) }}" alt="{{ item.titulo }}">
                     </div>
-                </div>
 
-                <div class="columns">
-                    <div class="column col-12 text-center section-header" id="tecnologias">
-                        <h2>El motor detrás de tu operación</h2>
-                    </div>
-                </div>
-    
-                <div class="columns">
-                    <div class="column col-10 col-sm-12 col-mx-auto tech-layout">
+                    <div class="portfolio-card-body">
+                        <span class="card-tag">{{ item.categoria }}</span>
+                        <h3>{{ item.titulo }}</h3>
+                        <p>{{ item.resumen_corto }}</p>
 
-                        <div class="slogan-content-tecnologias">
-                            <div class="tech-card">
-                                <h3>SAP Integration Suite</h3>
-                                <p>Las empresas pierden miles de horas cuando sus departamentos no hablan el mismo idioma. Utilizamos tecnología de integración de grado empresarial para crear autopistas invisibles entre tu inventario, tus ventas y tu facturación. Sin clics adicionales, sin exportar archivos, sin errores humanos. Tu información fluye y se sincroniza en tiempo real.</p>
-                            </div>
-                    
-                            <div class="tech-card">
-                                <h3>Microsoft Power BI</h3>
-                                <p>Los datos crudos no sirven si no puedes interpretarlos al instante. Transformamos la complejidad de tu operación en tableros visuales interactivos de alta precisión. Desde tu celular o computadora, obtienes una visión de rayos X de tus márgenes, fugas de capital y rendimiento en vivo. Dejas de adivinar y empiezas a dirigir con exactitud.</p>
-                            </div>
+                        <div class="portfolio-card-tags">
+                            {% for tech in item.stack[:3] %}
+                            <span class="stack-tag">{{ tech }}</span>
+                            {% endfor %}
                         </div>
 
-                        
-                        <div class="images-container hide-sm">
-                            <img class="tecnologias-img-sap" src="../static/images1/logo-sap.jpg" alt="Integración SAP CPI">
-                            <img class="tecnologias-img-powerbi" src="../static/images1/powerBi-logo.png" alt="Tablero Power BI">
-                        </div>
+                        <span class="card-link">Explorar arquitectura completa →</span>
                     </div>
-                </div>
+                </a>
+            </div>
+            {% endfor %}
+        </div>
 
+        <div class="text-center" style="margin-top: 2.25rem;">
+            <a class="btn-secondary-cta" href="/portafolio">Ver portafolio completo (3 proyectos)</a>
+        </div>
+    </div>
+</section>
+
+<!-- 4. METODOLOGÍA DE TRABAJO -->
+<section class="home-section">
+    <div class="container">
+        <div class="section-heading">
+            <span class="tech-eyebrow">Metodología</span>
+            <h2>Ejecución estructurada de principio a fin</h2>
+        </div>
+
+        <div class="columns steps-grid">
+            <div class="column col-3 col-md-6 col-sm-12">
+                <div class="step-card">
+                    <span class="step-number">01</span>
+                    <h4>Diagnóstico</h4>
+                    <p>Auditoría de fuentes de datos, sistemas actuales y cuellos de botella operativos.</p>
+                </div>
+            </div>
+            <div class="column col-3 col-md-6 col-sm-12">
+                <div class="step-card">
+                    <span class="step-number">02</span>
+                    <h4>Arquitectura</h4>
+                    <p>Diseño del modelo dimensional o diagrama de integración antes de escribir código.</p>
+                </div>
+            </div>
+            <div class="column col-3 col-md-6 col-sm-12">
+                <div class="step-card">
+                    <span class="step-number">03</span>
+                    <h4>Implementación</h4>
+                    <p>Desarrollo de flujos ETL, integraciones y tableros con validaciones de calidad.</p>
+                </div>
+            </div>
+            <div class="column col-3 col-md-6 col-sm-12">
+                <div class="step-card">
+                    <span class="step-number">04</span>
+                    <h4>Despliegue</h4>
+                    <p>Puesta en producción, documentación técnica y capacitación a tu equipo.</p>
+                </div>
             </div>
         </div>
 
-        <div class="yeo-contact">
-            <div class="container yeo-body">
-                <div class="columns">
-                    <div class="column col-12 text-center">
-                        <h2 class="feature-title">Hablemos de tu negocio</h2>
-                        <p id="contacto">Déjanos tus datos y un consultor se pondrá en contacto contigo. </p>
-                    </div>
-                    <div class="column col-6 col-md-8 col-sm-12 col-mx-auto">
-                        <form action="/api/contacto" method="POST" class="contact-form">
-                            <div class="form-group">
-                                <label class="form-label" for="nombre">Nombre completo</label>
-                                <input class="form-input" type="text" id="nombre" name="nombre">
-                            </div>
-                            <div class="form-group">
-                                <label class="form-label" for="correo">Correo corporativo</label>
-                                <input class="form-input" type="email" id="correo" name="correo">
-                            </div>
-                            <div class="form-group">
-                                <label class="form-label" for="empresa">Nombre de la empresa</label>
-                                <input class="form-input" type="text" id="empresa" name="empresa">
-                            </div>
-                            <div class="form-group text-center">
-                                <button type="submit" class="btn btn-primary btn-lg">Solicitar Consulta</button>
-                                <div id="form-mensaje" style="margin-top: 15px; font-weight: 600; display: none;"></div>
-                            </div>
-                            <div style="display: none;" aria-hidden="true">
-                                <label for="website_url">Sitio Web</label>
-                                <input type="text" id="website_url" name="website_url" tabindex="-1" autocomplete="off">
-                            </div>
-                        </form>
-                    </div>
-                </div>
-            </div>
+        <div class="section-footer-cta">
+            <a href="/nosotros" class="card-link">Conocer más sobre la firma →</a>
         </div>
-        
-        <div class="yeo-footer">
-            <div class="container">
-                <div class="columns">
-                    <div class="column col-3 col-sm-6">
-                        <div class="yeo-footer-content">
-                            <h4>Servicios</h4>
-                            <ul class="nav">
-                                <li class="nav-item">
-                                    <a href="#we-do">Visualización de datos</a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="#we-do">Integración de sistemas </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="#we-do">Soluciones web</a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="column col-3 col-sm-6">
-                        <div class="yeo-footer-content">
-                            <h4>Contactanos</h4>
-                            <ul class="nav">
-                                <li class="nav-item">
-                                    <a href="#">+52 5513697981</a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="#">+52 5533988096</a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="#">contacto@diemsolutions.me</a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="https://www.instagram.com/diemsolutionsmx/">@diemsolutionsmx</a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="column col-3 col-sm-6">
-                        <div class="yeo-footer-content">
-                            <h4>Ubicación y legal</h4>
-                            <ul class="nav">
-                                <li class="nav-item">
-                                    <a href="https://www.google.com/maps/place/Ciudad+de+M%C3%A9xico,+CDMX/@19.3909832,-99.3084269,50054m/data=!3m2!1e3!4b1!4m6!3m5!1s0x85ce0026db097507:0x54061076265ee841!8m2!3d19.4326077!4d-99.133208!16zL20vMDRzcWo?entry=ttu&g_ep=EgoyMDI2MDUyNy4wIKXMDSoASAFQAw%3D%3D">Ciudad de Mexico y area metropolitana</a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="../static/legal.pdf" target="_blank">Aviso de Privacidad y Términos de Servicio</a>
-                                </li>
-                                <li class="nav-item">
-                                    <a href="#">©2026 Diem Solutions. Todos los derechos reservados.</a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    <script src="../static/js/main.js"></script>
-</body>
+    </div>
+</section>
 
-</html>
+<!-- 5. CIERRE DE CONVERSIÓN (DIAGNÓSTICO RÁPIDO) -->
+<section class="home-section section-alt" id="contacto">
+    <div class="container">
+        <div class="columns">
+            <div class="column col-6 col-md-8 col-sm-12 col-mx-auto">
+                <div class="section-heading">
+                    <span class="tech-eyebrow">Contacto</span>
+                    <h2>Hablemos de tu operación</h2>
+                    <p>Déjanos tus datos y un consultor se pondra en contacto contigo.</p>
+                </div>
+
+                <form action="/api/contacto" method="POST" class="contact-form">
+                    <div class="form-group">
+                        <label class="form-label" for="nombre">Nombre completo</label>
+                        <input class="form-input" type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="correo">Correo corporativo</label>
+                        <input class="form-input" type="email" id="correo" name="correo" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="empresa">Nombre de la empresa</label>
+                        <input class="form-input" type="text" id="empresa" name="empresa" required>
+                    </div>
+                    <div class="form-group text-center">
+                        <button type="submit" class="btn-primary-cta btn-full">Solicitar Diagnóstico</button>
+                        <div id="form-mensaje" style="margin-top: 15px; font-weight: 600; display: none;"></div>
+                    </div>
+                    <div style="display: none;" aria-hidden="true">
+                        <label for="website_url">Sitio Web</label>
+                        <input type="text" id="website_url" name="website_url" tabindex="-1" autocomplete="off">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script src="{{ url_for('static', filename='js/hero-pipeline.js') }}"></script>
+{% endblock %}

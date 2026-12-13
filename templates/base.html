@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="robots" content="index, follow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='images1/logotipo4.svg') }}">
+
+    <!-- Tipografía Técnica Plus Jakarta Sans + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Hojas de estilo base -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/responsive.css') }}">
+
+    <!-- Google reCAPTCHA v3 -->
+    <script src="https://www.google.com/recaptcha/api.js?render=6Ldd6QAuAAAAAF6GEli9sNgjjgl6Ohan9-2CnVOw"></script>
+
+    <!-- SEO Dinámico por Ruta -->
+    <title>{% block title %}Consultoría en Análisis de Datos e Integración de Sistemas | DIEM Solutions{% endblock %}</title>
+    <meta name="description" content="{% block meta_description %}Especialistas en Business Intelligence con Power BI y arquitectura SAP Integration Suite. Centraliza tus datos y automatiza tu operación.{% endblock %}">
+    <meta name="keywords" content="análisis de datos, Power BI, SAP CPI, SAP Integration Suite, dashboards ejecutivos, automatización, consultoría TI, modelado de datos, ETL">
+    <meta name="author" content="DIEM Solutions">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="{% block og_title %}DIEM Solutions | Business Intelligence e Integración de Sistemas{% endblock %}">
+    <meta property="og:description" content="{% block og_description %}Eliminamos silos de información mediante tableros interactivos en Power BI e integraciones empresariales en tiempo real.{% endblock %}">
+    <meta property="og:url" content="https://www.diemsolutions.me{{ request.path if request else '/' }}">
+    <meta property="og:type" content="website">
+
+    {% block extra_head %}{% endblock %}
+</head>
+
+<body>
+    <!-- Barra de Navegación Global -->
+    <header class="site-header">
+        <div class="container">
+            <nav class="site-navbar" aria-label="Navegación principal">
+                <!-- Marca -->
+                <div class="navbar-left">
+                    <a class="brand-logo" href="/">
+                        <img class="brand-logo-img" src="{{ url_for('static', filename='images1/DIEM_Logo_3.png') }}" alt="Logotipo DIEM Solutions">
+                        <span class="brand-logo-text">DIEM <span class="brand-logo-sub">Solutions</span></span>
+                    </a>
+                </div>
+
+                <!--Enlaces de navegación -->
+                <div class="navbar-center" id="nav-menu">
+                    <a class="nav-link {{ 'active' if request and request.path == '/' else '' }}" href="/">Inicio</a>
+                    <a class="nav-link {{ 'active' if request and request.path.startswith('/servicios') else '' }}" href="/servicios">Servicios</a>
+                    <a class="nav-link {{ 'active' if request and request.path.startswith('/portafolio') else '' }}" href="/portafolio">Portafolio</a>
+                    <a class="nav-link {{ 'active' if request and request.path.startswith('/nosotros') else '' }}" href="/nosotros">Nosotros</a>
+                    <!-- CTA visible solo dentro del menú móvil -->
+                    <a class="btn-primary-cta mobile-only-cta" href="/contacto">Contacto</a>
+                </div>
+
+                <!-- Botón CTA + Hamburguesa móvil -->
+                <div class="navbar-right">
+                    <a class="btn-primary-cta desktop-only-cta" href="/contacto">Contacto</a>
+                    <button id="menu-toggle" class="hamburger-btn" type="button" aria-label="Abrir menú de navegación">☰</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer Corporativo Global -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="columns footer-grid">
+                <!-- Columna 1: Firma -->
+                <div class="column col-4 col-md-6 col-sm-12 footer-brand-col">
+                    <a class="footer-brand" href="/">
+                        <img src="{{ url_for('static', filename='images1/DIEM.png') }}" alt="DIEM Solutions" class="footer-logo">
+                        <span>DIEM Solutions</span>
+                    </a>
+                    <p class="footer-tagline">
+                        Arquitectura de datos, Business Intelligence e integración de sistemas empresariales para operaciones basadas en evidencia.
+                    </p>
+                    <span class="footer-status-badge">
+                        <span class="status-dot"></span> Operando en CDMX y Área Metropolitana
+                    </span>
+                </div>
+
+                <!-- Columna 2: Soluciones -->
+                <div class="column col-2 col-md-6 col-sm-6 footer-col">
+                    <h4>Soluciones</h4>
+                    <ul class="footer-links">
+                        <li><a href="/servicios#business-intelligence">Business Intelligence</a></li>
+                        <li><a href="/servicios#integracion-sistemas">Integración de Sistemas</a></li>
+                        <li><a href="/servicios#arquitectura-etl">Modelado y ETL</a></li>
+                        <li><a href="/portafolio">Casos y Demos</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Firma -->
+                <div class="column col-2 col-md-6 col-sm-6 footer-col">
+                    <h4>Firma</h4>
+                    <ul class="footer-links">
+                        <li><a href="/nosotros">Nosotros</a></li>
+                        <li><a href="/nosotros#metodologia">Metodología</a></li>
+                        <li><a href="/contacto">Diagnóstico Técnico</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 4: Contacto Directo -->
+                <div class="column col-4 col-md-6 col-sm-12 footer-col">
+                    <h4>Contacto Directo</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:contacto@diemsolutions.me">contacto@diemsolutions.me</a></li>
+                        <li><a href="tel:+525513697981">+52 55 1369 7981</a></li>
+                        <li><a href="tel:+525533988096">+52 55 3398 8096</a></li>
+                        <li><a href="https://www.instagram.com/diemsolutionsmx/" target="_blank" rel="noopener noreferrer">Instagram: @diemsolutionsmx</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Barra inferior legal -->
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2026 DIEM Solutions. Todos los derechos reservados.</p>
+                <div class="footer-legal-links">
+                    <a href="/privacidad">Aviso de Privacidad</a>
+                    <span class="separator">·</span>
+                    <a href="{{ url_for('static', filename='legal.pdf') }}" target="_blank" rel="noopener noreferrer">Términos de Servicio (PDF)</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    {% block extra_scripts %}{% endblock %}
+</body>
+
+</html>
