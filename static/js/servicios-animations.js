@@ -1,7 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-    // ======================================================================
     // 1. INTERACTIVIDAD PIPELINE POWER BI
-    // ======================================================================
     const pbiRoot = document.getElementById("pbi-anim-widget");
     if (pbiRoot) {
         const datasets = {
@@ -108,9 +106,7 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    // ======================================================================
-    // 2. SIMULACIÓN iFLOW SAP CLOUD INTEGRATION (CPI)
-    // ======================================================================
+    // 2. SIMULACIÓN iFLOW SAP CLOUD INTEGRATION
     const sapRoot = document.getElementById("sap-anim-widget");
     if (sapRoot) {
         const packet = sapRoot.querySelector("#sap-packet");
@@ -124,7 +120,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const logEl = sapRoot.querySelector("#sap-anim-log");
         const triggerBtn = sapRoot.querySelector("#sap-anim-trigger");
 
-        // Cables SVG reales para seguir la trayectoria exacta
+        // Cables SVG para seguir la trayectoria exacta
         const svgLines = sapRoot.querySelectorAll("svg line");
         const svgPaths = sapRoot.querySelectorAll("svg path");
         const wireIn = svgLines[0] || null;
@@ -209,7 +205,6 @@ document.addEventListener("DOMContentLoaded", () => {
             if (loopTimeout) clearTimeout(loopTimeout);
 
             const speed = isManual ? 1.5 : 1.8;
-            // Alterna 1 a 1 entre SAP S/4HANA y Logística/SFTP tanto en automático como en clic manual
             const routeToSftp = (cycleIndex % 2 === 1);
             cycleIndex++;
 
@@ -220,13 +215,13 @@ document.addEventListener("DOMContentLoaded", () => {
                 packet.setAttribute("opacity", "1");
             }
 
-            // 1. Origen -> Entrada a SAP CPI sobre el cable
+            // 1. Origen
             setWireActive(wireIn, true);
             if (logEl) logEl.textContent = "POST /api/order (JSON) → Recibiendo payload...";
             await tweenMove(64, 98, 176, 98, 520 * speed);
             setWireActive(wireIn, false);
 
-            // 2. Entrada -> Message Mapping (en el borde inferior para no tapar el título)
+            // 2. Entrada 
             await tweenMove(176, 98, 265, 96, 360 * speed);
             if (stepMapping) stepMapping.classList.add("sap-anim-step-lit");
             if (logEl) logEl.textContent = "POST /api/order (JSON) → Transformando esquema...";
@@ -240,7 +235,7 @@ document.addEventListener("DOMContentLoaded", () => {
             await wait(300 * speed);
             if (stepMapping) stepMapping.classList.remove("sap-anim-step-lit");
 
-            // 3. Message Mapping -> Content Router
+            // 3. Message Mapping
             if (stepRouter) stepRouter.classList.add("sap-anim-step-lit");
             await tweenMove(265, 96, 265, 162, 420 * speed);
             if (logEl) {
@@ -251,7 +246,7 @@ document.addEventListener("DOMContentLoaded", () => {
             await wait(340 * speed);
             if (stepRouter) stepRouter.classList.remove("sap-anim-step-lit");
 
-            // 4. Content Router -> Salida exacta por la curva SVG correspondiente
+            // 4. Content Router
             if (routeToSftp) {
                 await tweenMove(265, 162, 354, 146, 280 * speed);
                 setWireActive(wireSftp, true);
