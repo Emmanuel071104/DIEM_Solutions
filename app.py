@@ -60,7 +60,7 @@ PROYECTOS_PORTAFOLIO = {
         "resumen_corto": "Consolidación de $24.9M en ingresos y +25,200 órdenes en un modelo relacional con simulación de precios y segmentación de clientes.",
         "imagen_principal": "images1/dashboard_demo_1.1.png",
         "ventana_titulo": "Power BI Desktop · Modelo Dimensional, DAX & What-If",
-        "stack": ["Power BI", "Power Query (M)", "DAX Avanzado", "Modelado Dimensional", "Parámetros What-If"],
+        "stack": ["Power BI", "Power Query (M)", "DAX Avanzado", "Modelado Dimensional"],
         "metricas": [
             {"valor": "4 Vistas", "etiqueta": "Ejecutiva, Geográfica, Producto y Clientes"},
             {"valor": "+20 DAX", "etiqueta": "Medidas de inteligencia de tiempo y metas"},
@@ -69,7 +69,7 @@ PROYECTOS_PORTAFOLIO = {
         "reto": "La dirección comercial necesitaba auditar simultáneamente ingresos, margen operativo, tasas de devolución por producto y comportamiento de compra por región y perfil demográfico, sin depender de reportes estáticos en Excel ni cálculos manuales cada cierre de mes.",
         "arquitectura": [
             {
-                "titulo": "1. Modelado Relacional Multi-Hecho (Sales & Returns)",
+                "titulo": "1. Modelado Relacional Multi-Hecho",
                 "detalle": "Diseño de un esquema dimensional limpio que conecta dos tablas transaccionales (Sales Data y Returns Data) con catálogos maestros de Clientes, Productos (Categoría y Subcategoría), Territorios y una tabla Calendario dedicada para inteligencia de tiempo."
             },
             {
@@ -85,45 +85,45 @@ PROYECTOS_PORTAFOLIO = {
             {
                 "tab": "1. Resumen Ejecutivo",
                 "imagen": "images1/dashboard_demo_1.1.png",
-                "pie": "Vista ejecutiva principal ($24.9M en ingresos, $10.5M de utilidad, 25.2K órdenes y 2.2% tasa de devolución) con tendencia histórica, cumplimiento de metas mensuales y Top 10 de productos."
+                "pie": "Vista ejecutiva principal con tendencia histórica, cumplimiento de metas mensuales y Top 10 de productos."
             },
             {
                 "tab": "2. Mapa Geográfico",
                 "imagen": "images1/dashboard_demo_1.2.png",
-                "pie": "Distribución geoespacial interactiva de demanda y volumen comercial segmentada por regiones globales (Norteamérica, Europa y Pacífico)."
+                "pie": "Distribución geoespacial interactiva de demanda y volumen comercial segmentada por regiones globales."
             },
             {
                 "tab": "3. Producto & What-If",
                 "imagen": "images1/dashboard_demo_1.3.png",
-                "pie": "Análisis granular por SKU con tacómetros de cumplimiento mensual, selector dinámico de métricas y parámetro What-If para simular impacto por ajuste de precios."
+                "pie": "Análisis granular por SKU con tacómetros de cumplimiento mensual y selector dinámico de métricas."
             },
             {
                 "tab": "4. Analítica de Clientes",
                 "imagen": "images1/dashboard_demo_1.4.png",
-                "pie": "Segmentación de 17.4K clientes únicos por nivel de ingresos y ocupación, ranking Top 100 por facturación y narrativas automáticas de hallazgos."
+                "pie": "Segmentación de clientes únicos por nivel de ingresos y ocupación, ranking Top 100 por facturación y narrativas automáticas de hallazgos."
             },
             {
                 "tab": "5. Modelo de Datos",
                 "imagen": "images1/dashboard_demo_1.5.png",
-                "pie": "Arquitectura relacional en Power BI: tablas de hechos (Sales Data y Returns Data) vinculadas 1 a muchos con dimensiones maestras y tablas de parámetros."
+                "pie": "Arquitectura relacional en Power BI: tablas de hechos vinculadas 1 a muchos con dimensiones maestras y tablas de parámetros."
             },
             {
                 "tab": "6. Medidas DAX",
                 "imagen": "images1/dashboard_demo_1.6.png",
-                "pie": "Tabla dedicada de medidas DAX organizadas para cálculos acumulados (Rolling Revenue/Profit), comparativos intermensuales y tasas de devolución."
+                "pie": "Tabla dedicada de medidas DAX organizadas para cálculos acumulados, comparativos intermensuales y tasas de devolución."
             }
         ],
         "entregables": [
             "Modelo dimensional multi-hecho documentado y optimizado para alto rendimiento.",
             "Tabla dedicada con más de 20 medidas DAX de rentabilidad, rolling windows y metas.",
-            "Cuatro vistas interactivas con navegación lateral y simulador de escenarios What-If."
+            "Cuatro vistas interactivas con navegación lateral."
         ]
     },
     "control-logistico-supply-chain-power-bi": {
         "slug": "control-logistico-supply-chain-power-bi",
         "categoria": "Business Intelligence · Power Bi",
         "titulo": "Control de Cumplimiento Logístico, Cadena de Suministro y Rentabilidad",
-        "subtitulo": "Sistema de inteligencia operativa en Power BI para auditar entregas a tiempo (OTIF), tiempos de envío por modalidad y margen real por categoría.",
+        "subtitulo": "Sistema de inteligencia operativa en Power BI para auditar entregas a tiempo, tiempos de envío por modalidad y margen real por categoría.",
         "resumen_corto": "Monitoreo de $56.83M en ventas y 15.54K órdenes bajo un Esquema Estrella que detecta retrasos regionales y categorías con margen negativo.",
         "imagen_principal": "images1/dashboard_demo_2.1.png",
         "ventana_titulo": "Power BI · Supply Chain, Fulfillment & Star Schema",
@@ -141,7 +141,7 @@ PROYECTOS_PORTAFOLIO = {
             },
             {
                 "titulo": "2. Lógica de Cumplimiento y Tabla Dedicada de Medidas",
-                "detalle": "Creación de reglas de clasificación para auditar el Estado de Entrega y centralización de indicadores DAX: Ganancia neta ($5.97M), Margen de beneficio % (10.51%), Tasa de entrega a tiempo %, Órdenes retrasadas y Tiempo promedio de envío en días."
+                "detalle": "Creación de reglas de clasificación para auditar el Estado de Entrega y centralización de indicadores DAX: Ganancia neta, Margen de beneficio, Tasa de entrega a tiempo , Órdenes retrasadas y Tiempo promedio de envío en días."
             },
             {
                 "titulo": "3. Tres Vistas Especializadas de Decisión",
@@ -152,22 +152,22 @@ PROYECTOS_PORTAFOLIO = {
             {
                 "tab": "1. Resumen Ejecutivo",
                 "imagen": "images1/dashboard_demo_2.1.png",
-                "pie": "Panorama general ($56.83M en ventas, $5.97M ganancia neta, 10.51% margen y 42.26% entregas a tiempo) con evolución mensual, desglose de 15.54K órdenes por estado de entrega y mapa global."
+                "pie": "Panorama general con evolución mensual, desglose de órdenes por estado de entrega y mapa global."
             },
             {
                 "tab": "2. Logística y Retrasos",
                 "imagen": "images1/dashboard_demo_2.2.png",
-                "pie": "Diagnóstico operativo: ranking de órdenes retrasadas por región (Central America y Western Europe a la cabeza), tiempos promedio por clase de envío y matriz por estatus del pedido."
+                "pie": "Diagnóstico operativo, ranking de órdenes retrasadas por región, tiempos promedio por clase de envío y matriz por estatus del pedido."
             },
             {
                 "tab": "3. Rentabilidad y Categorías",
                 "imagen": "images1/dashboard_demo_2.3.png",
-                "pie": "Top 10 categorías por volumen de ventas, ganancia neta por segmento (Consumer, Corporate, Home Office) y gráfico de dispersión para detectar categorías con margen negativo."
+                "pie": "Top 10 categorías por volumen de ventas, ganancia neta por segmento y gráfico de dispersión para detectar categorías con margen negativo."
             },
             {
                 "tab": "4. Esquema Estrella",
                 "imagen": "images1/dashboard_demo_2.5.png",
-                "pie": "Modelo dimensional en Power BI: tabla central Fact_OrderItems conectada 1 a muchos con OrderLocation, Product, Customer y Calendar."
+                "pie": "Modelo dimensional, tabla central de hechos conectada 1 a muchos con sus tablas de dimensiones."
             },
             {
                 "tab": "5. Tabla de Medidas",
@@ -195,7 +195,7 @@ PROYECTOS_PORTAFOLIO = {
             {"valor": "XPath", "etiqueta": "Validación estructural en tiempo real"},
             {"valor": "200 OK", "etiqueta": "Respuesta síncrona y alertas SMTP"}
         ],
-        "reto": "Al recibir órdenes de compra desde portales externos o sistemas comerciales hacia el ERP, los payloads incompletos (como pedidos sin dirección de envío o datos fiscales críticos) provocaban rechazos silenciosos, reprocesos manuales y pérdida de trazabilidad operativa.",
+        "reto": "Al recibir órdenes de compra desde portales externos o sistemas comerciales hacia el ERP, los payloads incompletos como pedidos sin dirección de envío o datos fiscales críticos provocaban rechazos silenciosos, reprocesos manuales y pérdida de trazabilidad operativa.",
         "arquitectura": [
             {
                 "titulo": "1. Recepción Segura vía Adaptador HTTPS",
@@ -207,34 +207,34 @@ PROYECTOS_PORTAFOLIO = {
             },
             {
                 "titulo": "3. Persistencia en SAP Data Store y Alertas Automáticas",
-                "detalle": "Cuando la orden está completa (ej. Orden 405), se procesa y dispara una confirmación XML estructurada. Si llega con un campo obligatorio vacío (ej. Orden 210 sin DireccionEnvio), el iFlow la resguarda en el almacén persistente 'Pedidos_No_Procesados' en estado Waiting y envía una alerta inmediata para revisión."
+                "detalle": "Cuando la orden está completa, se procesa y dispara una confirmación XML estructurada. Si llega con un campo obligatorio vacío, el iFlow la resguarda en el almacén persistente en estado Waiting y envía una alerta inmediata para revisión."
             }
         ],
         "evidencias": [
             {
                 "tab": "1. Request Orden Válida",
                 "imagen": "images1/postman_orden_correcta.png",
-                "pie": "Prueba HTTPS POST con payload XML completo (Orden 405 · Acme Corp · $50,000) y respuesta síncrona 200 OK confirmando el procesamiento."
+                "pie": "Prueba HTTPS POST con payload XML completo  y respuesta síncrona confirmando el procesamiento."
             },
             {
                 "tab": "2. Notificación XML",
                 "imagen": "images1/gmail orden correcta.png",
-                "pie": "Salida automatizada del camino exitoso: notificación por correo con la estructura XML procesada de la orden 405."
+                "pie": "Salida automatizada del camino exitoso: notificación por correo con la estructura XML procesada de la orden."
             },
             {
                 "tab": "3. Request Orden Incompleta",
                 "imagen": "images1/postman_orden_error.png",
-                "pie": "Prueba de tolerancia a fallos: envío de la Orden 210 (Tech Global) con el nodo <DireccionEnvio> vacío; el iFlow detecta la anomalía al instante."
+                "pie": "Prueba de tolerancia a fallos, el iFlow detecta el error al instante."
             },
             {
                 "tab": "4. SAP Data Store (Cola)",
                 "imagen": "images1/datastore.png",
-                "pie": "Almacenamiento persistente 'Pedidos_No_Procesados' en SAP CPI reteniendo la Orden 210 en estado Waiting para evitar pérdida de transacciones."
+                "pie": "Almacenamiento persistente en SAP CPI reteniendo la Orden en estado Waiting para evitar pérdida de transacciones."
             },
             {
                 "tab": "5. Alerta de Excepción",
                 "imagen": "images1/gmail orden error.png",
-                "pie": "Enrutamiento por excepción (XPath) que dispara una alerta automática indicando el ID de orden afectado (210) para su atención inmediata."
+                "pie": "Enrutamiento por excepción que dispara una alerta automática indicando el ID de orden afectada para su atención inmediata."
             }
         ],
         "entregables": [

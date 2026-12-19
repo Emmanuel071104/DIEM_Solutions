@@ -737,7 +737,7 @@ a:focus {
 
 .hub-kpi-num {
     font-family: var(--font-mono);
-    font-size: 0.98rem;
+    font-size: 0.80rem;
     font-weight: 700;
     color: #FFFFFF;
     line-height: 1.1;

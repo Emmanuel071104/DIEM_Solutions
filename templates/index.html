@@ -32,12 +32,6 @@
             <div class="column col-6 col-md-12 hero-visual">
                 <div class="pipeline-widget" id="hero-pipeline" aria-label="Diagrama interactivo de integración y análisis de datos">
 
-                    <div class="pipeline-header">
-                        <div class="pipeline-dots"><span></span><span></span><span></span></div>
-                        <span class="pipeline-code-title">DIEM_PIPELINE</span>
-                        <span class="pipeline-status"><span class="status-pulse">
-                    </div>
-
                     <!-- Animación Hero-->
                     <div class="hub-stage">
 
@@ -88,7 +82,6 @@
                         <!-- COLUMNA IZQUIERDA: 3 Fuentes -->
                         <div class="hub-col-left">
                             <button type="button" class="hub-node is-active" data-xray-node
-                                data-xray-title="01 · ERP / SAP"
                                 data-xray-desc="Conexión directa con inventarios y facturación sin exportar archivos planos.">
                                 <svg class="hub-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                                     <rect x="2" y="3" width="20" height="7" rx="2" />
@@ -100,7 +93,7 @@
                             </button>
 
                             <button type="button" class="hub-node" data-xray-node
-                                data-xray-title="02 · CRM / Ventas"
+                               
                                 data-xray-desc="Pedidos, clientes y cotizaciones sincronizados en tiempo real entre áreas.">
                                 <svg class="hub-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                                     <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
@@ -112,7 +105,6 @@
                             </button>
 
                             <button type="button" class="hub-node" data-xray-node
-                                data-xray-title="03 · Excel / DB"
                                 data-xray-desc="Consolidación automática de hojas dispersas y bases operativas en un solo flujo.">
                                 <svg class="hub-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                                     <ellipse cx="12" cy="5" rx="9" ry="3" />
@@ -126,7 +118,6 @@
                         <!-- COLUMNA CENTRAL-->
                         <div class="hub-col-center">
                             <button type="button" class="hub-core-node" data-xray-node
-                                data-xray-title="04 · Integración &amp; DW"
                                 data-xray-desc="Orquestación SAP CPI, limpieza ETL y modelado estrella sin errores humanos.">
                                 <span class="hub-radar-ring" aria-hidden="true"></span>
                                 <svg class="hub-core-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -144,47 +135,41 @@
                         <!-- COLUMNA DERECHA -->
                         <div class="hub-col-right">
                             <button type="button" class="hub-kpi-node" data-xray-node
-                                data-xray-title="05 · Eficiencia Operativa"
                                 data-xray-desc="Elimina hasta 95% de captura manual repetitiva y retrasos en cierres.">
                                 <div class="kpi-top-row">
                                     <svg class="kpi-mini-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
                                         <circle cx="12" cy="12" r="9" />
                                         <polyline points="12 7 12 12 15 14" />
                                     </svg>
-                                    <span class="hub-kpi-num">-95%</span>
+                                    <span class="hub-kpi-num">Cero captura</span>
                                 </div>
-                                <span class="hub-kpi-lbl">Trabajo manual</span>
                             </button>
 
                             <button type="button" class="hub-kpi-node" data-xray-node
-                                data-xray-title="06 · Visibilidad Power BI"
                                 data-xray-desc="Tableros ejecutivos actualizados 24/7 para dirigir con métricas reales.">
                                 <div class="kpi-top-row">
                                     <svg class="kpi-mini-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
                                         <polyline points="23 4 23 10 17 10" />
                                         <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10" />
                                     </svg>
-                                    <span class="hub-kpi-num">24/7</span>
+                                    <span class="hub-kpi-num">Datos al dia</span>
                                 </div>
-                                <span class="hub-kpi-lbl">Tiempo real</span>
                             </button>
 
                             <button type="button" class="hub-kpi-node hub-kpi-featured" data-xray-node
-                                data-xray-title="07 · Gobernanza Total"
                                 data-xray-desc="Auditoría completa desde el dato de origen hasta el indicador directivo.">
                                 <div class="kpi-top-row">
                                     <div class="mini-bars" aria-hidden="true">
                                         <span></span><span></span><span></span>
                                     </div>
-                                    <span class="hub-kpi-num">100%</span>
+                                    <span class="hub-kpi-num">Control total</span>
                                 </div>
-                                <span class="hub-kpi-lbl">Trazabilidad</span>
                             </button>
                         </div>
                     </div>
 
                     <div class="xray-drawer" id="xray-panel" aria-live="polite">
-                        <span class="xray-badge" id="xray-tag">01 · ERP / SAP</span>
+                        <span class="xray-badge" id="xray-tag"></span>
                         <p class="xray-copy" id="xray-text">Conexión directa con inventarios y facturación sin exportar archivos planos.</p>
                     </div>
 
@@ -330,7 +315,9 @@
                 <div class="section-heading">
                     <span class="tech-eyebrow">Contacto</span>
                     <h2>Hablemos de tu operación</h2>
-                    <p>Déjanos tus datos y un consultor se pondra en contacto contigo.</p>
+                    <p>Déjanos tus datos y agendamos una llamada breve de 15 minutos para revisar tus sistemas
+                        actuales y proponerte una ruta clara para integrar tus datos sin frenar tu operación diaria.
+                    </p>
                 </div>
 
                 <form action="/api/contacto" method="POST" class="contact-form">
