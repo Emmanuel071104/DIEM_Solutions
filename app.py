@@ -121,7 +121,7 @@ PROYECTOS_PORTAFOLIO = {
     },
     "control-logistico-supply-chain-power-bi": {
         "slug": "control-logistico-supply-chain-power-bi",
-        "categoria": "Business Intelligence · Power Bi",
+        "categoria": "Business Intelligence · Power BI",
         "titulo": "Control de Cumplimiento Logístico, Cadena de Suministro y Rentabilidad",
         "subtitulo": "Sistema de inteligencia operativa en Power BI para auditar entregas a tiempo, tiempos de envío por modalidad y margen real por categoría.",
         "resumen_corto": "Monitoreo de $56.83M en ventas y 15.54K órdenes bajo un Esquema Estrella que detecta retrasos regionales y categorías con margen negativo.",
