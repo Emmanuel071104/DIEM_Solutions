@@ -296,7 +296,6 @@ def sitemap():
         {"loc": "/portafolio", "lastmod": hoy},
         {"loc": "/nosotros", "lastmod": hoy},
         {"loc": "/contacto", "lastmod": hoy},
-        {"loc": "/privacidad", "lastmod": hoy},
     ]
 
     for slug in PROYECTOS_PORTAFOLIO.keys():
